@@ -1,5 +1,13 @@
 # AURA release notes
 
+## 1.1.0 - Redesigned interface (2026-11-15)
+
+- Five views in a top bar: Mix, Fix list, Auto-Mix, Stems, Reference. Nothing removed; projects open unchanged.
+- Mix home with the genre target corridor, Mix score, "Fix next" and Loudness / Stereo / Punch / Tonal balance cards.
+- Fix list: ranked, Pin and "Not a problem for this track"; pins and hidden items are saved with the project.
+- Mini mode (760x440) and a first-run screen. The Mac installer removes old AURA copies from the user plug-in folder.
+- Download: https://github.com/Autonomous-Capital-Allocation-System/AURA-Updates/releases/tag/v1.1.0
+
 ## 1.0.0 - First full release (2026-10-18)
 
 - Follows the 3.9.x betas; projects saved with a beta open unchanged.

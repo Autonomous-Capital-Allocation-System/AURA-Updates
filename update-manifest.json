@@ -3,7 +3,7 @@
   "product": "AURA",
   "latestVersion": "3.9.10",
   "minimumSupportedVersion": "3.0.0",
-  "releaseNotes": "AURA 1.0.0 is here (the first full release; it follows the 3.9.x betas): code-signed installers, updates that install from inside the plug-in, license activation and a new user guide. Download and install AURA 1.0.0 from the release page. Fully close the DAW before installing.",
+  "releaseNotes": "AURA 1.1.0 is here, with a redesigned interface: five clear views (Mix, Fix list, Auto-Mix, Stems, Reference), code-signed installers, updates that install from inside the plug-in, and license activation. Download and install AURA 1.1.0 from the release page. Fully close the DAW before installing.",
   "releaseNotesUrl": "https://github.com/Autonomous-Capital-Allocation-System/AURA-Updates/blob/main/CHANGELOG.md",
-  "downloadPageUrl": "https://github.com/Autonomous-Capital-Allocation-System/AURA-Updates/releases/tag/v1.0.0"
+  "downloadPageUrl": "https://github.com/Autonomous-Capital-Allocation-System/AURA-Updates/releases/tag/v1.1.0"
 }

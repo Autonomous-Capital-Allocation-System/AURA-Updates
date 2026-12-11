@@ -1,5 +1,13 @@
 # AURA release notes
 
+## 1.1.1 - A more reliable Auto-Mix (2026-12-11)
+
+- Auto-Mix balances stems against each other using the genre's tonal balance; the music bus is no longer buried.
+- Every stem judged on its average level; Apply is bounded (+3 / -8 dB per Apply, +6 dB total until Undo) and re-measured.
+- No REF ticked by default (old row-1 REF removed once); same result at any buffer size or sample rate.
+- Genre arrows (previous / next) next to the genre picker. Updated user guide.
+- Download: https://github.com/Autonomous-Capital-Allocation-System/AURA-Updates/releases/tag/v1.1.1
+
 ## 1.1.0 - Redesigned interface (2026-11-15)
 
 - Five views in a top bar: Mix, Fix list, Auto-Mix, Stems, Reference. Nothing removed; projects open unchanged.
